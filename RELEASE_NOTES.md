@@ -26,7 +26,7 @@ ToolVault 将超级收藏夹作为默认主页，采用新的无边框玻璃工�
 
 - 安装版：`ToolVault-Setup-0.6.1-windows-x64.exe`。
 - 便携版：`ToolVault-0.6.1-windows-x64.zip`；完整解压后运行其中的 `ToolVault.exe`，不要只复制 EXE。
-- 指南：`ToolVault_快速使用指南.docx`；校验值：`SHA256SUMS.txt`。
+- 单独下载指南请选 `ToolVault-Quick-Guide.docx`，安装和解压后的指南名为 `ToolVault_快速使用指南.docx`。校验文件为 `SHA256SUMS.txt`。
 
 安装前退出正在运行的 ToolVault 和任务窗口。收藏备份可在工作台中导出为 JSON；原始业务文件仍保留在各自位置。
 

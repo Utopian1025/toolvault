@@ -29,7 +29,7 @@
 | --- | --- |
 | [ToolVault-Setup-0.6.1-windows-x64.exe](https://github.com/Utopian1025/toolvault/releases/download/v0.6.1/ToolVault-Setup-0.6.1-windows-x64.exe) | 推荐安装版，安装到当前用户，可选桌面快捷方式和右键入口。 |
 | [ToolVault-0.6.1-windows-x64.zip](https://github.com/Utopian1025/toolvault/releases/download/v0.6.1/ToolVault-0.6.1-windows-x64.zip) | 便携版，完整解压后运行其中的 `ToolVault.exe`，保持整个目录完整。 |
-| [ToolVault_快速使用指南.docx](https://github.com/Utopian1025/toolvault/releases/download/v0.6.1/ToolVault_%E5%BF%AB%E9%80%9F%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.docx) | 详细操作、工具参数和快捷调用说明。 |
+| [ToolVault 快速使用指南.docx](https://github.com/Utopian1025/toolvault/releases/download/v0.6.1/ToolVault-Quick-Guide.docx) | 详细操作、工具参数和快捷调用说明。 |
 | [SHA256SUMS.txt](https://github.com/Utopian1025/toolvault/releases/download/v0.6.1/SHA256SUMS.txt) | 下载文件的 SHA256 校验值。 |
 
 请下载上表的安装包或便携包；GitHub 自动生成的 **Source code** 压缩包不是可运行的软件。
