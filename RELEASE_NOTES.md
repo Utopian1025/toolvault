@@ -1,6 +1,14 @@
-# ToolVault 0.6.0
+# ToolVault 0.6.1
 
-0.6.0 将超级收藏夹作为默认主页，采用新的无边框玻璃工作台，并加入任务进度浮窗和资料清单。批量压缩、转 PDF、表格拆分与资料清单目前在独立的兼容工具窗口中运行。
+在超级收藏夹按 Alt+Q 打开收藏圆盘。点击收藏，或从圆心拖向目标再松开。全局快捷键现在直接打开圆盘。每页最多八项，支持分组、翻页和 Ctrl+K 搜索。
+
+要整理单个文件，在超级收藏夹点击“圆盘”选择文件，也可启用资源管理器右键菜单后选择“ToolVault · 放入收藏位置”。默认移动，按住 Ctrl 选择目标可复制。确认前请核对路径。同名文件不会覆盖。自建分组用于导航，只有真实文件夹能接收文件。
+
+Quicker 可用 --quick 打开圆盘，或用 --quick --input "完整文件路径" 归档。跨卷移动和企业网络目录尚未全面验证。
+
+## 工作台与原有工具
+
+ToolVault 将超级收藏夹作为默认主页，采用新的无边框玻璃工作台，并加入任务进度浮窗和资料清单。批量压缩、转 PDF、表格拆分与资料清单目前在独立的兼容工具窗口中运行。
 
 ## 新增与改进
 
@@ -14,10 +22,10 @@
 
 ## 安装与升级
 
-从 [0.6.0 发布页](https://github.com/Utopian1025/toolvault/releases/tag/v0.6.0) 下载：
+从 [0.6.1 发布页](https://github.com/Utopian1025/toolvault/releases/tag/v0.6.1) 下载：
 
-- 安装版：`ToolVault-Setup-0.6.0-windows-x64.exe`。
-- 便携版：`ToolVault-0.6.0-windows-x64.zip`；完整解压后运行其中的 `ToolVault.exe`，不要只复制 EXE。
+- 安装版：`ToolVault-Setup-0.6.1-windows-x64.exe`。
+- 便携版：`ToolVault-0.6.1-windows-x64.zip`；完整解压后运行其中的 `ToolVault.exe`，不要只复制 EXE。
 - 指南：`ToolVault_快速使用指南.docx`；校验值：`SHA256SUMS.txt`。
 
 安装前退出正在运行的 ToolVault 和任务窗口。收藏备份可在工作台中导出为 JSON；原始业务文件仍保留在各自位置。
